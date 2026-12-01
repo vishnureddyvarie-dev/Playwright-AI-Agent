@@ -1,0 +1,37 @@
+- generic [ref=e437]:
+  - banner [ref=e438]:
+    - generic [ref=e439]:
+      - generic [ref=e440]: GREENKART
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e441] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e442] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+  - generic [ref=e444]:
+    - table [ref=e445]:
+      - rowgroup [ref=e446]:
+        - row [ref=e447]:
+          - cell "#" [ref=e448]
+          - cell "Product Name" [ref=e449]
+          - cell "Quantiry" [ref=e450]
+          - cell "Price" [ref=e451]
+          - cell "Total" [ref=e452]
+      - rowgroup [ref=e453]:
+        - row [ref=e454]:
+          - cell [ref=e455]
+          - cell [ref=e457]:
+            - paragraph [ref=e458]: Brocolli - 1 Kg
+          - cell [ref=e459]:
+            - paragraph [ref=e460]: "1"
+          - cell [ref=e461]:
+            - paragraph [ref=e462]: "120"
+          - cell [ref=e463]:
+            - paragraph [ref=e464]: "120"
+    - generic [ref=e465]:
+      - generic [ref=e466]:
+        - textbox "Enter promo code" [ref=e467]: NOT-A-REAL-CODE
+        - button "Apply" [active] [ref=e473] [cursor=pointer]
+        - text: Invalid code ..!
+      - text: "No. of Items : 1 Total Amount :"
+      - generic [ref=e469]: "120"
+      - text: "Discount : 0%Total After Discount : 120"
+      - button "Place Order" [ref=e470] [cursor=pointer]

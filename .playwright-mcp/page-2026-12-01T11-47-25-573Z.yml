@@ -1,0 +1,93 @@
+- generic [ref=e365]:
+  - banner [ref=e366]:
+    - generic [ref=e367]:
+      - generic [ref=e368]: GREENKART
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e370] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+  - generic [ref=e375]:
+    - generic [ref=e376]:
+      - generic [ref=e377]:
+        - generic [ref=e378]:
+          - generic [ref=e379]: "Page size:"
+          - combobox "Page size:" [ref=e380]:
+            - option "5"
+            - option "10" [selected]
+            - option "20"
+        - generic [ref=e381]:
+          - generic [ref=e382]: "Search:"
+          - searchbox "Search:" [ref=e383]
+      - list "Pagination" [ref=e385]:
+        - listitem:
+          - button "First" [disabled]
+        - listitem:
+          - button "Previous" [disabled]
+        - listitem [ref=e386]:
+          - button "1 (current)" [ref=e473] [cursor=pointer]:
+            - text: "1"
+            - generic [ref=e474]: (current)
+        - listitem [ref=e389]:
+          - button "2" [ref=e475] [cursor=pointer]
+        - listitem [ref=e395]:
+          - button "Next" [active] [ref=e396] [cursor=pointer]
+        - listitem [ref=e397]:
+          - button "Last" [ref=e398] [cursor=pointer]
+    - 'table "Sorted by name: descending order" [ref=e399]':
+      - alert [ref=e400]: "Sorted by name: descending order"
+      - rowgroup [ref=e401]:
+        - row [ref=e402]:
+          - 'columnheader "Veg/fruit name: activate to sort column ascending" [ref=e403] [cursor=pointer]': Veg/fruit name
+          - 'columnheader "Price: activate to sort column ascending" [ref=e405] [cursor=pointer]': Price
+          - 'columnheader "Discount price: activate to sort column ascending" [ref=e406] [cursor=pointer]': Discount price
+      - rowgroup [ref=e407]:
+        - row [ref=e476]:
+          - cell "Wheat" [ref=e477]
+          - cell "67" [ref=e478]
+          - cell "28" [ref=e479]
+        - row [ref=e480]:
+          - cell "Tomato" [ref=e481]
+          - cell "37" [ref=e482]
+          - cell "26" [ref=e483]
+        - row [ref=e484]:
+          - cell "Strawberry" [ref=e485]
+          - cell "23" [ref=e486]
+          - cell "15" [ref=e487]
+        - row [ref=e488]:
+          - cell "Rice" [ref=e489]
+          - cell "37" [ref=e490]
+          - cell "46" [ref=e491]
+        - row [ref=e492]:
+          - cell "Potato" [ref=e493]
+          - cell "34" [ref=e494]
+          - cell "22" [ref=e495]
+        - row [ref=e453]:
+          - cell "Pineapple" [ref=e454]
+          - cell "44" [ref=e455]
+          - cell "34" [ref=e456]
+        - row [ref=e457]:
+          - cell "Orange" [ref=e458]
+          - cell "88" [ref=e459]
+          - cell "23" [ref=e460]
+        - row [ref=e461]:
+          - cell "Mango" [ref=e462]
+          - cell "93" [ref=e463]
+          - cell "53" [ref=e464]
+        - row [ref=e465]:
+          - cell "Guava" [ref=e466]
+          - cell "42" [ref=e467]
+          - cell "20" [ref=e468]
+        - row [ref=e469]:
+          - cell "Dragon fruit" [ref=e470]
+          - cell "58" [ref=e471]
+          - cell "40" [ref=e472]
+  - generic [ref=e428]:
+    - generic [ref=e429]: Delivery Date
+    - generic [ref=e431]:
+      - generic [ref=e432]:
+        - spinbutton "--" [ref=e433]: "12"
+        - generic [ref=e434]: /
+        - generic [ref=e435]: "0"
+        - spinbutton "--" [ref=e436]: "1"
+        - generic [ref=e437]: /
+        - spinbutton "----" [ref=e438]: "2026"
+      - button [ref=e439] [cursor=pointer]
+      - button [ref=e443] [cursor=pointer]

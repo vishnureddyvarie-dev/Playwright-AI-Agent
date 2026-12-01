@@ -1,0 +1,58 @@
+- generic [ref=e441]:
+  - banner [ref=e442]:
+    - generic [ref=e443]:
+      - generic [ref=e444]: GREENKART
+      - generic [ref=e446]:
+        - searchbox "Search for Vegetables and Fruits" [ref=e447]: Tomato
+        - button [ref=e448] [cursor=pointer]
+      - generic [ref=e449]:
+        - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e450] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/hyd-qa-summit
+        - link "Top Deals" [ref=e451] [cursor=pointer]:
+          - /url: "#/offers"
+        - link "Flight Booking" [ref=e452] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/dropdownsPractise/
+        - table [ref=e454]:
+          - rowgroup [ref=e455]:
+            - row [ref=e803]:
+              - cell "Items" [ref=e457]
+              - cell ":" [ref=e458]
+              - cell [ref=e804]:
+                - strong [ref=e460]: "1"
+            - row [ref=e805]:
+              - cell "Price" [ref=e462]
+              - cell ":" [ref=e463]
+              - cell [ref=e806]:
+                - strong [ref=e465]: "16"
+        - link [active] [ref=e466] [cursor=pointer]:
+          - /url: "#"
+          - img "Cart" [ref=e467]
+        - generic [ref=e808]:
+          - list [ref=e811]:
+            - listitem [ref=e812]:
+              - generic [ref=e814]:
+                - paragraph [ref=e815]: Tomato - 1 Kg
+                - paragraph [ref=e816]: ₹ 16
+              - generic [ref=e817]:
+                - paragraph [ref=e818]: 1 No.
+                - paragraph [ref=e819]: ₹ 16
+              - link "×" [ref=e820] [cursor=pointer]:
+                - /url: "#"
+          - button "PROCEED TO CHECKOUT" [ref=e824] [cursor=pointer]
+  - generic [ref=e525]:
+    - img "Tomato - 1 Kg" [ref=e527]
+    - heading "Tomato - 1 Kg" [level=4] [ref=e528]
+    - paragraph [ref=e529]: ₹ 16
+    - generic [ref=e530]:
+      - link "–" [ref=e531] [cursor=pointer]:
+        - /url: "#"
+      - spinbutton [ref=e532]: "1"
+      - link "+" [ref=e533] [cursor=pointer]:
+        - /url: "#"
+    - button "ADD TO CART" [ref=e825] [cursor=pointer]
+  - contentinfo [ref=e800]:
+    - paragraph [ref=e801]:
+      - text: © 2019
+      - strong [ref=e802]: GreenKart
+      - text: "- buy veg and fruits online"
+  - text: ₹ ₹ ₹ ₹
